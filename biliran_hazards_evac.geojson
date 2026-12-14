@@ -1,0 +1,472 @@
+{
+  "type": "FeatureCollection",
+  "name": "Biliran_Province_Hazard_Evacuation_GIS",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.3965,
+          11.5618
+        ]
+      },
+      "properties": {
+        "site_id": "EC-01",
+        "name": "Naval Municipal Gymnasium",
+        "municipality": "Naval",
+        "barangay": "Poblacion",
+        "category": "Evacuation Center",
+        "hazard_type": "None (Safe Shelter)",
+        "risk_level": "Low",
+        "elevation_m": 14,
+        "capacity_or_pop": 1200,
+        "status": "Active / Primary Hub",
+        "notes": "Main provincial/municipal evacuation shelter with generator and water supply"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.4005,
+          11.5772
+        ]
+      },
+      "properties": {
+        "site_id": "EC-02",
+        "name": "Biliran Province State University (BiPSU) Gym",
+        "municipality": "Naval",
+        "barangay": "Larrazabal",
+        "category": "Evacuation Center",
+        "hazard_type": "None (Safe Shelter)",
+        "risk_level": "Low",
+        "elevation_m": 22,
+        "capacity_or_pop": 1500,
+        "status": "Active / Elevated Shelter",
+        "notes": "Reinforced concrete gymnasium on elevated terrain away from coast"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.3982,
+          11.5635
+        ]
+      },
+      "properties": {
+        "site_id": "EC-03",
+        "name": "Naval Central School",
+        "municipality": "Naval",
+        "barangay": "Padre Inocentes Garcia",
+        "category": "Evacuation Center",
+        "hazard_type": "None (Safe Shelter)",
+        "risk_level": "Low",
+        "elevation_m": 16,
+        "capacity_or_pop": 800,
+        "status": "Standby / DepEd MOA",
+        "notes": "Designated school evacuation site per DepEd Order 37"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.3828,
+          11.6192
+        ]
+      },
+      "properties": {
+        "site_id": "EC-04",
+        "name": "Almeria Municipal Gymnasium",
+        "municipality": "Almeria",
+        "barangay": "Poblacion",
+        "category": "Evacuation Center",
+        "hazard_type": "None (Safe Shelter)",
+        "risk_level": "Low",
+        "elevation_m": 18,
+        "capacity_or_pop": 650,
+        "status": "Active",
+        "notes": "Primary shelter for coastal barangays of Almeria"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.3621,
+          11.6785
+        ]
+      },
+      "properties": {
+        "site_id": "EC-05",
+        "name": "Kawayan Municipal Covered Court",
+        "municipality": "Kawayan",
+        "barangay": "Poblacion",
+        "category": "Evacuation Center",
+        "hazard_type": "None (Safe Shelter)",
+        "risk_level": "Low",
+        "elevation_m": 15,
+        "capacity_or_pop": 600,
+        "status": "Active",
+        "notes": "Reinforced covered plaza for northern coastal residents"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.5398,
+          11.6531
+        ]
+      },
+      "properties": {
+        "site_id": "EC-06",
+        "name": "Culaba Covered Plaza & Evacuation Hub",
+        "municipality": "Culaba",
+        "barangay": "San Roque",
+        "category": "Evacuation Center",
+        "hazard_type": "None (Safe Shelter)",
+        "risk_level": "Low",
+        "elevation_m": 20,
+        "capacity_or_pop": 600,
+        "status": "Active",
+        "notes": "Serves eastern coastal communities facing Samar Sea"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.5812,
+          11.5715
+        ]
+      },
+      "properties": {
+        "site_id": "EC-07",
+        "name": "Caibiran Municipal Evacuation Center",
+        "municipality": "Caibiran",
+        "barangay": "Palanay",
+        "category": "Evacuation Center",
+        "hazard_type": "None (Safe Shelter)",
+        "risk_level": "Low",
+        "elevation_m": 19,
+        "capacity_or_pop": 750,
+        "status": "Active",
+        "notes": "Elevated municipal facility away from Caibiran River floodplain"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.5732,
+          11.4754
+        ]
+      },
+      "properties": {
+        "site_id": "EC-08",
+        "name": "Cabucgayan Civic Gymnasium",
+        "municipality": "Cabucgayan",
+        "barangay": "Balaquid",
+        "category": "Evacuation Center",
+        "hazard_type": "None (Safe Shelter)",
+        "risk_level": "Low",
+        "elevation_m": 17,
+        "capacity_or_pop": 650,
+        "status": "Active",
+        "notes": "Primary evacuation center for southeastern Biliran"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.4745,
+          11.4668
+        ]
+      },
+      "properties": {
+        "site_id": "EC-09",
+        "name": "Biliran Town Municipal Gym",
+        "municipality": "Biliran",
+        "barangay": "San Isidro",
+        "category": "Evacuation Center",
+        "hazard_type": "None (Safe Shelter)",
+        "risk_level": "Low",
+        "elevation_m": 24,
+        "capacity_or_pop": 700,
+        "status": "Active",
+        "notes": "Elevated shelter near Biliran Bridge corridor"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.442,
+          11.5845
+        ]
+      },
+      "properties": {
+        "site_id": "HZ-01",
+        "name": "Brgy. Lucsoon Upland Slope Zone",
+        "municipality": "Naval",
+        "barangay": "Lucsoon",
+        "category": "Hazard Zone",
+        "hazard_type": "Landslide",
+        "risk_level": "High",
+        "elevation_m": 210,
+        "capacity_or_pop": 1450,
+        "status": "Critical Monitoring",
+        "notes": "Steep (>45%) weathered volcanic soil; historic 2017 Urduja landslide site"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.535,
+          11.552
+        ]
+      },
+      "properties": {
+        "site_id": "HZ-02",
+        "name": "Brgy. Cabibihan (Sitio Macalpi) Slope",
+        "municipality": "Caibiran",
+        "barangay": "Cabibihan",
+        "category": "Hazard Zone",
+        "hazard_type": "Landslide",
+        "risk_level": "High",
+        "elevation_m": 245,
+        "capacity_or_pop": 980,
+        "status": "Critical Monitoring",
+        "notes": "Susceptible to debris flow and rock fractures during intense rainfall"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.426,
+          11.6215
+        ]
+      },
+      "properties": {
+        "site_id": "HZ-03",
+        "name": "Brgy. Iyusan (Sitio Barubuhan) Ridge",
+        "municipality": "Almeria",
+        "barangay": "Iyusan",
+        "category": "Hazard Zone",
+        "hazard_type": "Landslide",
+        "risk_level": "High",
+        "elevation_m": 230,
+        "capacity_or_pop": 820,
+        "status": "Critical Monitoring",
+        "notes": "Road-cut instability and steep riverbanks along upland road"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.515,
+          11.638
+        ]
+      },
+      "properties": {
+        "site_id": "HZ-04",
+        "name": "Culaba Upland Road Corridor",
+        "municipality": "Culaba",
+        "barangay": "Binongtoan",
+        "category": "Hazard Zone",
+        "hazard_type": "Landslide",
+        "risk_level": "High",
+        "elevation_m": 260,
+        "capacity_or_pop": 1100,
+        "status": "High Alert",
+        "notes": "MGB-identified extensive upland rain-induced landslide susceptibility"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.448,
+          11.542
+        ]
+      },
+      "properties": {
+        "site_id": "HZ-05",
+        "name": "Brgy. Libtong Volcanic Slope",
+        "municipality": "Naval",
+        "barangay": "Libtong",
+        "category": "Hazard Zone",
+        "hazard_type": "Landslide",
+        "risk_level": "Moderate",
+        "elevation_m": 185,
+        "capacity_or_pop": 1200,
+        "status": "Advisory",
+        "notes": "Quaternary volcanic terrain with moderate slope failure risk"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.4045,
+          11.5445
+        ]
+      },
+      "properties": {
+        "site_id": "HZ-06",
+        "name": "Caraycaray River Lower Floodplain",
+        "municipality": "Naval",
+        "barangay": "Caraycaray",
+        "category": "Hazard Zone",
+        "hazard_type": "Flood",
+        "risk_level": "High",
+        "elevation_m": 5,
+        "capacity_or_pop": 2300,
+        "status": "Flood Warning",
+        "notes": "Low-lying alluvial plain prone to rapid flash flooding during heavy typhoons"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.576,
+          11.5735
+        ]
+      },
+      "properties": {
+        "site_id": "HZ-07",
+        "name": "Caibiran River Basin Lowlands",
+        "municipality": "Caibiran",
+        "barangay": "Victory",
+        "category": "Hazard Zone",
+        "hazard_type": "Flood",
+        "risk_level": "High",
+        "elevation_m": 4,
+        "capacity_or_pop": 1850,
+        "status": "Flood Warning",
+        "notes": "Riverbank overflow and drainage bottleneck during prolonged rain"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.394,
+          11.583
+        ]
+      },
+      "properties": {
+        "site_id": "HZ-08",
+        "name": "Anas River Downstream Corridor",
+        "municipality": "Naval",
+        "barangay": "Atipolo",
+        "category": "Hazard Zone",
+        "hazard_type": "Flood",
+        "risk_level": "Moderate",
+        "elevation_m": 7,
+        "capacity_or_pop": 1650,
+        "status": "Advisory",
+        "notes": "Moderate inundation (<1.5m) during extreme rainfall events"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.3925,
+          11.5592
+        ]
+      },
+      "properties": {
+        "site_id": "HZ-09",
+        "name": "Naval Coastal Boulevard & Port Area",
+        "municipality": "Naval",
+        "barangay": "Santissimo Rosario",
+        "category": "Hazard Zone",
+        "hazard_type": "Storm Surge",
+        "risk_level": "High",
+        "elevation_m": 2,
+        "capacity_or_pop": 2900,
+        "status": "Mandatory Pre-emptive Evac",
+        "notes": "Exposed to Biliran Strait storm surge (>2m) and coastal wave action"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.471,
+          11.4645
+        ]
+      },
+      "properties": {
+        "site_id": "HZ-10",
+        "name": "Biliran Strait Coastal Strip",
+        "municipality": "Biliran",
+        "barangay": "Poblacion",
+        "category": "Hazard Zone",
+        "hazard_type": "Storm Surge",
+        "risk_level": "High",
+        "elevation_m": 2,
+        "capacity_or_pop": 1750,
+        "status": "Mandatory Pre-emptive Evac",
+        "notes": "Low coastal elevation adjacent to Biliran Strait"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.371,
+          11.688
+        ]
+      },
+      "properties": {
+        "site_id": "HZ-11",
+        "name": "Kawayan Northwestern Coastline",
+        "municipality": "Kawayan",
+        "barangay": "Tucdao",
+        "category": "Hazard Zone",
+        "hazard_type": "Storm Surge",
+        "risk_level": "Moderate",
+        "elevation_m": 3,
+        "capacity_or_pop": 1400,
+        "status": "Advisory",
+        "notes": "Exposed to Visayan Sea swells and 1-2m storm surge"
+      }
+    }
+  ]
+}

@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Biliran Province Hazard &amp; Evacuation WebGIS</title>
+  <!-- Leaflet CSS -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="app-layout">
+    <!-- Sidebar Control Panel -->
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-header">
+        <div class="badge">DRRM WebGIS • Region VIII</div>
+        <h1>Biliran Hazard &amp; Evacuation Map</h1>
+        <p class="subtitle">Interactive Spatial Decision Support System for Flood, Landslide, Storm Surge &amp; Shelter Mapping</p>
+      </div>
+
+      <!-- Summary KPI Cards -->
+      <div class="kpi-grid">
+        <div class="kpi-card safe">
+          <span class="kpi-label">Evacuation Hubs</span>
+          <span class="kpi-value" id="kpi-shelters">0</span>
+          <span class="kpi-sub" id="kpi-capacity">0 total capacity</span>
+        </div>
+        <div class="kpi-card danger">
+          <span class="kpi-label">Hazard Zones</span>
+          <span class="kpi-value" id="kpi-hazards">0</span>
+          <span class="kpi-sub" id="kpi-exposed">0 exposed pop.</span>
+        </div>
+      </div>
+
+      <!-- Search & Filter Controls -->
+      <div class="control-section">
+        <h2>Layer &amp; Risk Filters</h2>
+        <div class="input-group">
+          <label for="search-input">Search Barangay / Site</label>
+          <input type="text" id="search-input" placeholder="e.g., Naval, Lucsoon, Gym..." />
+        </div>
+
+        <div class="input-group">
+          <label for="municipality-filter">Municipality</label>
+          <select id="municipality-filter">
+            <option value="ALL">All Municipalities (Biliran Island)</option>
+            <option value="Naval">Naval (Capital)</option>
+            <option value="Almeria">Almeria</option>
+            <option value="Kawayan">Kawayan</option>
+            <option value="Culaba">Culaba</option>
+            <option value="Caibiran">Caibiran</option>
+            <option value="Cabucgayan">Cabucgayan</option>
+            <option value="Biliran">Biliran</option>
+          </select>
+        </div>
+
+        <div class="toggle-list">
+          <label class="toggle-item">
+            <input type="checkbox" id="toggle-evac" checked />
+            <span class="dot evac"></span>
+            <span>Evacuation Centers (Safe Zones)</span>
+          </label>
+          <label class="toggle-item">
+            <input type="checkbox" id="toggle-landslide" checked />
+            <span class="dot landslide"></span>
+            <span>Landslide Susceptibility Zones</span>
+          </label>
+          <label class="toggle-item">
+            <input type="checkbox" id="toggle-flood" checked />
+            <span class="dot flood"></span>
+            <span>Flood &amp; River Overflow Zones</span>
+          </label>
+          <label class="toggle-item">
+            <input type="checkbox" id="toggle-surge" checked />
+            <span class="dot surge"></span>
+            <span>Storm Surge Coastal Zones</span>
+          </label>
+          <label class="toggle-item">
+            <input type="checkbox" id="toggle-buffers" checked />
+            <span class="dot buffer"></span>
+            <span>Hazard Impact Radius (1.5 km)</span>
+          </label>
+        </div>
+      </div>
+
+      <!-- Nearest Shelter Finder -->
+      <div class="control-section">
+        <h2>Nearest Safe Shelter Tool</h2>
+        <p class="helper-text">Click any <strong>Hazard Zone</strong> on the map or select one below to calculate distance to the nearest Evacuation Center.</p>
+        <div class="input-group">
+          <select id="hazard-select">
+            <option value="">-- Select a Hazard Zone --</option>
+          </select>
+        </div>
+        <div id="nearest-result" class="nearest-box hidden"></div>
+      </div>
+
+      <!-- Site Directory List -->
+      <div class="control-section list-section">
+        <h2>Visible Sites (<span id="visible-count">0</span>)</h2>
+        <ul id="site-list" class="site-list"></ul>
+      </div>
+
+      <footer class="sidebar-footer">
+        <span>Data Sources: MGB, PHIVOLCS, Biliran PDRRMO</span>
+        <a href="data/biliran_hazards_evac.geojson" download>Download GeoJSON</a> •
+        <a href="data/biliran_hazards_evac.csv" download>CSV</a>
+      </footer>
+    </aside>
+
+    <!-- Map Container -->
+    <main class="map-wrapper">
+      <button id="mobile-toggle" class="mobile-toggle" aria-label="Toggle Menu">☰ Layers &amp; Tools</button>
+      <div id="map"></div>
+
+      <!-- Floating Map Legend -->
+      <div class="map-legend">
+        <h4>Map Legend</h4>
+        <div class="legend-row"><span class="swatch evac"></span> Evacuation Center</div>
+        <div class="legend-row"><span class="swatch landslide"></span> Landslide Hazard</div>
+        <div class="legend-row"><span class="swatch flood"></span> Flood Hazard</div>
+        <div class="legend-row"><span class="swatch surge"></span> Storm Surge Hazard</div>
+        <div class="legend-row"><span class="line-swatch"></span> Evacuation Route Vector</div>
+      </div>
+    </main>
+  </div>
+
+  <!-- Leaflet JS -->
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+  <!-- Main Application Script -->
+  <script src="js/app.js"></script>
+</body>
+</html>

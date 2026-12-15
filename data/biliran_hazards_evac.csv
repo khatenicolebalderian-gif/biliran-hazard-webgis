@@ -9,13 +9,10 @@ EC-07,Caibiran Municipal Evacuation Center,Caibiran,Palanay,Evacuation Center,No
 EC-08,Cabucgayan Civic Gymnasium,Cabucgayan,Balaquid,Evacuation Center,None (Safe Shelter),Low,11.4754,124.5732,17,650,Active,Primary evacuation center for southeastern Biliran
 EC-09,Biliran Town Municipal Gym,Biliran,San Isidro,Evacuation Center,None (Safe Shelter),Low,11.4668,124.4745,24,700,Active,Elevated shelter near Biliran Bridge corridor
 HZ-01,Brgy. Lucsoon Upland Slope Zone,Naval,Lucsoon,Hazard Zone,Landslide,High,11.5845,124.442,210,1450,Critical Monitoring,Steep (>45%) weathered volcanic soil; historic 2017 Urduja landslide site
-HZ-02,Brgy. Cabibihan (Sitio Macalpi) Slope,Caibiran,Cabibihan,Hazard Zone,Landslide,High,11.552,124.535,245,980,Critical Monitoring,Susceptible to debris flow and rock fractures during intense rainfall
-HZ-03,Brgy. Iyusan (Sitio Barubuhan) Ridge,Almeria,Iyusan,Hazard Zone,Landslide,High,11.6215,124.426,230,820,Critical Monitoring,Road-cut instability and steep riverbanks along upland road
-HZ-04,Culaba Upland Road Corridor,Culaba,Binongtoan,Hazard Zone,Landslide,High,11.638,124.515,260,1100,High Alert,MGB-identified extensive upland rain-induced landslide susceptibility
-HZ-05,Brgy. Libtong Volcanic Slope,Naval,Libtong,Hazard Zone,Landslide,Moderate,11.542,124.448,185,1200,Advisory,Quaternary volcanic terrain with moderate slope failure risk
-HZ-06,Caraycaray River Lower Floodplain,Naval,Caraycaray,Hazard Zone,Flood,High,11.5445,124.4045,5,2300,Flood Warning,Low-lying alluvial plain prone to rapid flash flooding during heavy typhoons
-HZ-07,Caibiran River Basin Lowlands,Caibiran,Victory,Hazard Zone,Flood,High,11.5735,124.576,4,1850,Flood Warning,Riverbank overflow and drainage bottleneck during prolonged rain
-HZ-08,Anas River Downstream Corridor,Naval,Atipolo,Hazard Zone,Flood,Moderate,11.583,124.394,7,1650,Advisory,Moderate inundation (<1.5m) during extreme rainfall events
-HZ-09,Naval Coastal Boulevard & Port Area,Naval,Santissimo Rosario,Hazard Zone,Storm Surge,High,11.5592,124.3925,2,2900,Mandatory Pre-emptive Evac,Exposed to Biliran Strait storm surge (>2m) and coastal wave action
-HZ-10,Biliran Strait Coastal Strip,Biliran,Poblacion,Hazard Zone,Storm Surge,High,11.4645,124.471,2,1750,Mandatory Pre-emptive Evac,Low coastal elevation adjacent to Biliran Strait
-HZ-11,Kawayan Northwestern Coastline,Kawayan,Tucdao,Hazard Zone,Storm Surge,Moderate,11.688,124.371,3,1400,Advisory,Exposed to Visayan Sea swells and 1-2m storm surge
+HZ-02,Brgy. Libtong Volcanic Slope,Naval,Libtong,Hazard Zone,Landslide,Moderate,11.542,124.448,185,1200,Advisory,Quaternary volcanic terrain with moderate slope failure risk
+HZ-03,Brgy. Calumpang Upland Terrace,Naval,Calumpang,Hazard Zone,Landslide,Low,11.5565,124.416,68,640,Low Susceptibility,Gentle footslope terrain with low rain-induced landslide susceptibility
+HZ-04,Caraycaray River Lower Floodplain,Naval,Caraycaray,Hazard Zone,Flood,High,11.5445,124.4045,5,2300,Flood Warning,Low-lying alluvial plain prone to rapid flash flooding during heavy typhoons
+HZ-05,Anas River Downstream Corridor,Naval,Atipolo,Hazard Zone,Flood,Moderate,11.583,124.394,7,1650,Advisory,Moderate inundation (<1.5m) during extreme rainfall events
+HZ-06,Brgy. Sabang Elevated Alluvial Zone,Naval,Sabang,Hazard Zone,Flood,Low,11.568,124.4085,26,920,Low Susceptibility,Elevated well-drained settlement with low flood inundation likelihood
+HZ-07,Naval Coastal Boulevard & Port Area,Naval,Santissimo Rosario,Hazard Zone,Storm Surge,High,11.5592,124.3925,2,2900,Mandatory Pre-emptive Evac,Exposed to Biliran Strait storm surge (>2m) and coastal wave action
+HZ-08,Kawayan Northwestern Coastline,Kawayan,Tucdao,Hazard Zone,Storm Surge,Moderate,11.688,124.371,3,1400,Advisory,Exposed to Visayan Sea swells and 1-2m storm surge

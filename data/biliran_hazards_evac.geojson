@@ -243,81 +243,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          124.535,
-          11.552
-        ]
-      },
-      "properties": {
-        "site_id": "HZ-02",
-        "name": "Brgy. Cabibihan (Sitio Macalpi) Slope",
-        "municipality": "Caibiran",
-        "barangay": "Cabibihan",
-        "category": "Hazard Zone",
-        "hazard_type": "Landslide",
-        "risk_level": "High",
-        "elevation_m": 245,
-        "capacity_or_pop": 980,
-        "status": "Critical Monitoring",
-        "notes": "Susceptible to debris flow and rock fractures during intense rainfall"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          124.426,
-          11.6215
-        ]
-      },
-      "properties": {
-        "site_id": "HZ-03",
-        "name": "Brgy. Iyusan (Sitio Barubuhan) Ridge",
-        "municipality": "Almeria",
-        "barangay": "Iyusan",
-        "category": "Hazard Zone",
-        "hazard_type": "Landslide",
-        "risk_level": "High",
-        "elevation_m": 230,
-        "capacity_or_pop": 820,
-        "status": "Critical Monitoring",
-        "notes": "Road-cut instability and steep riverbanks along upland road"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          124.515,
-          11.638
-        ]
-      },
-      "properties": {
-        "site_id": "HZ-04",
-        "name": "Culaba Upland Road Corridor",
-        "municipality": "Culaba",
-        "barangay": "Binongtoan",
-        "category": "Hazard Zone",
-        "hazard_type": "Landslide",
-        "risk_level": "High",
-        "elevation_m": 260,
-        "capacity_or_pop": 1100,
-        "status": "High Alert",
-        "notes": "MGB-identified extensive upland rain-induced landslide susceptibility"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           124.448,
           11.542
         ]
       },
       "properties": {
-        "site_id": "HZ-05",
+        "site_id": "HZ-02",
         "name": "Brgy. Libtong Volcanic Slope",
         "municipality": "Naval",
         "barangay": "Libtong",
@@ -335,12 +266,35 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          124.416,
+          11.5565
+        ]
+      },
+      "properties": {
+        "site_id": "HZ-03",
+        "name": "Brgy. Calumpang Upland Terrace",
+        "municipality": "Naval",
+        "barangay": "Calumpang",
+        "category": "Hazard Zone",
+        "hazard_type": "Landslide",
+        "risk_level": "Low",
+        "elevation_m": 68,
+        "capacity_or_pop": 640,
+        "status": "Low Susceptibility",
+        "notes": "Gentle footslope terrain with low rain-induced landslide susceptibility"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           124.4045,
           11.5445
         ]
       },
       "properties": {
-        "site_id": "HZ-06",
+        "site_id": "HZ-04",
         "name": "Caraycaray River Lower Floodplain",
         "municipality": "Naval",
         "barangay": "Caraycaray",
@@ -358,35 +312,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          124.576,
-          11.5735
-        ]
-      },
-      "properties": {
-        "site_id": "HZ-07",
-        "name": "Caibiran River Basin Lowlands",
-        "municipality": "Caibiran",
-        "barangay": "Victory",
-        "category": "Hazard Zone",
-        "hazard_type": "Flood",
-        "risk_level": "High",
-        "elevation_m": 4,
-        "capacity_or_pop": 1850,
-        "status": "Flood Warning",
-        "notes": "Riverbank overflow and drainage bottleneck during prolonged rain"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           124.394,
           11.583
         ]
       },
       "properties": {
-        "site_id": "HZ-08",
+        "site_id": "HZ-05",
         "name": "Anas River Downstream Corridor",
         "municipality": "Naval",
         "barangay": "Atipolo",
@@ -404,12 +335,35 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          124.4085,
+          11.568
+        ]
+      },
+      "properties": {
+        "site_id": "HZ-06",
+        "name": "Brgy. Sabang Elevated Alluvial Zone",
+        "municipality": "Naval",
+        "barangay": "Sabang",
+        "category": "Hazard Zone",
+        "hazard_type": "Flood",
+        "risk_level": "Low",
+        "elevation_m": 26,
+        "capacity_or_pop": 920,
+        "status": "Low Susceptibility",
+        "notes": "Elevated well-drained settlement with low flood inundation likelihood"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           124.3925,
           11.5592
         ]
       },
       "properties": {
-        "site_id": "HZ-09",
+        "site_id": "HZ-07",
         "name": "Naval Coastal Boulevard & Port Area",
         "municipality": "Naval",
         "barangay": "Santissimo Rosario",
@@ -427,35 +381,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          124.471,
-          11.4645
-        ]
-      },
-      "properties": {
-        "site_id": "HZ-10",
-        "name": "Biliran Strait Coastal Strip",
-        "municipality": "Biliran",
-        "barangay": "Poblacion",
-        "category": "Hazard Zone",
-        "hazard_type": "Storm Surge",
-        "risk_level": "High",
-        "elevation_m": 2,
-        "capacity_or_pop": 1750,
-        "status": "Mandatory Pre-emptive Evac",
-        "notes": "Low coastal elevation adjacent to Biliran Strait"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           124.371,
           11.688
         ]
       },
       "properties": {
-        "site_id": "HZ-11",
+        "site_id": "HZ-08",
         "name": "Kawayan Northwestern Coastline",
         "municipality": "Kawayan",
         "barangay": "Tucdao",
